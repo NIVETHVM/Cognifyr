@@ -1,4 +1,4 @@
-const API_BASE = import.meta.env.VITE_API_URL || 'http://localhost:4000'
+const API_BASE = 'https://cognifyr-na93.onrender.com'
 
 export type Role = 'customer' | 'agent' | 'admin'
 export type CustomerType = 'free' | 'paid' | 'vip' | 'enterprise'
